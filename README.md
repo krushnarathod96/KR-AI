@@ -1,1 +1,1 @@
-# KR-AI
+# KR-AI* Add new RT format for 16 bits per channel memory layout(P010,P016): VA_RT_FORMAT_YUV420_10BPP
